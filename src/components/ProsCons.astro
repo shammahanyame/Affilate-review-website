@@ -1,0 +1,37 @@
+---
+interface Props {
+  pros: string[];
+  cons: string[];
+  title?: string;
+}
+const { pros, cons, title } = Astro.props;
+---
+<section class="pros-cons" aria-label={title ?? 'Pros and cons'}>
+  {title && <h3>{title}</h3>}
+  <div class="cols">
+    <div class="pros">
+      <h4>Pros</h4>
+      <ul>
+        {pros.map((p) => <li>{p}</li>)}
+      </ul>
+    </div>
+    <div class="cons">
+      <h4>Cons</h4>
+      <ul>
+        {cons.map((c) => <li>{c}</li>)}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .pros-cons { margin: 1.5rem 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .pros, .cons { padding: 1rem; border-radius: 6px; }
+  .pros { background: #f0fdf4; border: 1px solid #bbf7d0; }
+  .cons { background: #fef2f2; border: 1px solid #fecaca; }
+  h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+  ul { margin: 0; padding-left: 1.25rem; }
+  li { margin: 0.25rem 0; }
+  @media (max-width: 600px) { .cols { grid-template-columns: 1fr; } }
+</style>

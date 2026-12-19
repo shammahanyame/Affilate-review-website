@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const reviews = (await getCollection('reviews'))
+  .filter((r) => !r.data.draft)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+<BaseLayout title="Reviews" description="All reviews and comparison guides for home office and ergonomic workspace equipment.">
+  <h1>Reviews and guides</h1>
+  {reviews.length === 0 ? (
+    <p>No reviews published yet.</p>
+  ) : (
+    <ul class="post-list">
+      {reviews.map((r) => (
+        <li>
+          <a href={`/reviews/${r.id}`}>{r.data.title}</a>
+          <span class="meta">{r.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })} · {r.data.category ?? 'Review'}</span>
+          <p>{r.data.description}</p>
+        </li>
+      ))}
+    </ul>
+  )}
+</BaseLayout>
+
+<style>
+  .post-list { list-style: none; padding: 0; }
+  .post-list li { padding: 1rem 0; border-bottom: 1px solid var(--color-border); }
+  .post-list a { font-weight: 600; text-decoration: none; }
+  .meta { display: block; font-size: 0.85rem; color: var(--color-muted); margin: 0.25rem 0; }
+  .post-list p { color: var(--color-muted); margin: 0.25rem 0 0; }
+</style>

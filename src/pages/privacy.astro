@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+<BaseLayout title="Privacy policy" description={`Privacy policy for ${SITE.name}.`}>
+  <h1>Privacy policy</h1>
+  <p><em>Draft — pending owner review and approval before publishing.</em></p>
+  <p>
+    This policy describes how {SITE.name} collects and uses information.
+  </p>
+  <h2>Information we collect</h2>
+  <p>
+    We do not require you to create an account. We may collect anonymous usage data through privacy-respecting analytics (page views, referrer, device type). We do not collect personal information unless you contact us directly.
+  </p>
+  <h2>Cookies</h2>
+  <p>
+    We use only essential cookies required for the site to function. Analytics, if enabled, is cookieless or uses minimal cookies. Affiliate merchants may set their own cookies when you click an affiliate link; their policies apply.
+  </p>
+  <h2>Affiliate links</h2>
+  <p>
+    Clicking an affiliate link takes you to a third-party site governed by that site's privacy policy. We are not responsible for their practices.
+  </p>
+  <h2>Contact</h2>
+  <p>
+    Questions: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+  </p>
+</BaseLayout>

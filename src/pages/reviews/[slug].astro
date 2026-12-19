@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
+import AffiliateDisclosure from '../../components/DisclosureBanner.astro';
+import ProsCons from '../../components/ProsCons.astro';
+import ComparisonTable from '../../components/ComparisonTable.astro';
+
+export async function getStaticPaths() {
+  const reviews = await getCollection('reviews');
+  return reviews
+    .filter((r) => !r.data.draft)
+    .map((r) => ({ params: { slug: r.id }, props: { review: r } }));
+}
+
+const { review } = Astro.props;
+const { Content } = await render(review);
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: review.data.title,
+  description: review.data.description,
+  datePublished: review.data.pubDate.toISOString(),
+  dateModified: (review.data.updatedDate ?? review.data.pubDate).toISOString(),
+  author: { '@type': 'Organization', name: review.data.author },
+  publisher: { '@type': 'Organization', name: 'Workspace Lab' },
+};
+---
+<BaseLayout
+  title={review.data.title}
+  description={review.data.description}
+  schema={schema}
+>
+  <article>
+    <header class="article-header">
+      <p class="meta">
+        {review.data.category ?? 'Review'} · {review.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+      </p>
+      <h1>{review.data.title}</h1>
+      <p class="lead">{review.data.description}</p>
+    </header>
+    <AffiliateDisclosure />
+    <div class="prose">
+      <Content components={{ ProsCons, ComparisonTable, AffiliateDisclosure }} />
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .article-header { margin-bottom: 1rem; }
+  .meta { font-size: 0.85rem; color: var(--color-muted); margin: 0; }
+  .lead { font-size: 1.1rem; color: var(--color-muted); }
+  .prose { max-width: 760px; }
+  .prose :global(h2) { margin-top: 2rem; }
+  .prose :global(table) { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
+  .prose :global(th), .prose :global(td) { border: 1px solid var(--color-border); padding: 0.5rem 0.75rem; }
+  .prose :global(th) { background: var(--color-surface); }
+</style>

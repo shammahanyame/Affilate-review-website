@@ -1,0 +1,27 @@
+---
+interface Props {
+  compact?: boolean;
+}
+const { compact = false } = Astro.props;
+---
+<aside class="affiliate-disclosure" role="note" aria-label="Affiliate disclosure">
+  {compact ? (
+    <p><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we may earn a commission at no extra cost to you. <a href="/disclosure">Details</a>.</p>
+  ) : (
+    <p><strong>Affiliate disclosure:</strong> This page contains affiliate links. If you click a link and make a purchase, we may earn a commission at no extra cost to you. Our recommendations are based on research (manufacturer specs, user reports, and published reviews). We do not claim hands-on testing unless we say so. <a href="/disclosure">Full disclosure</a>.</p>
+  )}
+</aside>
+
+<style>
+  .affiliate-disclosure {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.9rem;
+    color: #78350f;
+  }
+  .affiliate-disclosure p { margin: 0; }
+  .affiliate-disclosure a { color: #92400e; }
+</style>

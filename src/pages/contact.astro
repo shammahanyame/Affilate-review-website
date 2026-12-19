@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+<BaseLayout title="Contact" description={`Contact ${SITE.name}.`}>
+  <h1>Contact</h1>
+  <p>
+    For questions, corrections, or partnership inquiries, email us at
+    <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+  </p>
+  <p>We aim to reply within a few business days.</p>
+  <h2>Affiliate and partnership inquiries</h2>
+  <p>
+    We are open to affiliate partnerships that fit our niche and meet our editorial standards. Please include your program details and terms in your message.
+  </p>
+</BaseLayout>

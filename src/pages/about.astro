@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+<BaseLayout title="About" description={`About ${SITE.name}: who we are and how we review home office and ergonomic workspace equipment.`}>
+  <h1>About {SITE.name}</h1>
+  <p>
+    {SITE.name} is an editorial site dedicated to home office and ergonomic workspace equipment: standing desks, ergonomic chairs, monitor arms, keyboards, and desk accessories.
+  </p>
+  <h2>Who we are</h2>
+  <p>
+    We are a small editorial team. We are not a manufacturer, retailer, or industry insider. We do not accept payment for reviews or placement. Where an article contains affiliate links, that is clearly disclosed.
+  </p>
+  <h2>How we review</h2>
+  <p>
+    Our reviews are research-based. We gather facts from manufacturer pages, official documentation, and reputable independent reviews and user reports. We state our evaluation criteria up front, list honest cons, and say who a product is not for.
+  </p>
+  <p>
+    <strong>We do not claim hands-on testing we have not performed.</strong> Where a hands-on test would add value, we note it and, when possible, arrange real testing. Items awaiting hands-on testing are tracked internally rather than faked.
+  </p>
+  <h2>Corrections</h2>
+  <p>
+    If you spot an error, please <a href="/contact">contact us</a>. We correct factual errors promptly and note the change.
+  </p>
+</BaseLayout>

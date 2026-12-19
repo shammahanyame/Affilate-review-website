@@ -1,29 +1,43 @@
-# Home Office & Ergonomic Workspace Review Site
+# Astro Starter Kit: Minimal
 
-Affiliate review site (niche: home office & ergonomic workspace equipment). Built with Astro (planned), static, Markdown content.
-
-## Status
-- Phase 2 in progress. See /ops/STATE.md for current status.
-- Niche approved: home office & ergonomic workspace equipment.
-- Domain: pending owner choice (see /ops/APPROVALS.md).
-
-## Structure (planned)
-- `/src/content/` — Markdown articles
-- `/src/components/` — review/comparison/disclosure components
-- `/src/pages/` — routes
-- `/src/data/` — affiliate link manager (single source of truth)
-- `/public/` — static assets
-- `/ops/` — operations logs (state, decisions, content plan, approvals, reports)
-
-## How to run (once built)
-```bash
-npm install
-npm run dev
-npm run build
+```sh
+npm create astro@latest -- --template minimal
 ```
 
-## Owner notes
-- No secrets in repo. Use environment variables or a local secrets file excluded from git.
-- Affiliate links managed in one data file; redirects under `/go/<slug>`.
-- All affiliate links use `rel="sponsored nofollow"`.
-- See /ops/ for decisions, content plan, and approvals.
+> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+
+## 🚀 Project Structure
+
+Inside of your Astro project, you'll see the following folders and files:
+
+```text
+/
+├── public/
+├── src/
+│   └── pages/
+│       └── index.astro
+└── package.json
+```
+
+Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+
+There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+
+Any static assets, like images, can be placed in the `public/` directory.
+
+## 🧞 Commands
+
+All commands are run from the root of the project, from a terminal:
+
+| Command                   | Action                                           |
+| :------------------------ | :----------------------------------------------- |
+| `npm install`             | Installs dependencies                            |
+| `npm run dev`             | Starts local dev server at `localhost:4321`      |
+| `npm run build`           | Build your production site to `./dist/`          |
+| `npm run preview`         | Preview your build locally, before deploying     |
+| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
+| `npm run astro -- --help` | Get help using the Astro CLI                     |
+
+## 👀 Want to learn more?
+
+Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).

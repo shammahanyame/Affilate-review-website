@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+<BaseLayout title="Affiliate disclosure" description={`Affiliate disclosure for ${SITE.name}.`}>
+  <h1>Affiliate disclosure</h1>
+  <p>
+    {SITE.name} is a participant in affiliate programs. This means we may earn a commission when you click an affiliate link on our site and make a purchase, at no extra cost to you.
+  </p>
+  <h2>How it works</h2>
+  <ul>
+    <li>Some links on this site are affiliate links. They are marked with <code>rel="sponsored nofollow"</code> and route through our link manager.</li>
+    <li>If you click such a link and buy something, we may receive a commission from the merchant.</li>
+    <li>The price you pay is not increased by this.</li>
+  </ul>
+  <h2>Editorial independence</h2>
+  <p>
+    Affiliate relationships do not change our editorial content. We do not accept payment for placement, ranking, or favorable review. Products are included based on fit for the reader, not commission rate.
+  </p>
+  <h2>Research-based reviews</h2>
+  <p>
+    Our reviews are research-based unless we clearly state that we tested a product hands-on. We base them on manufacturer specifications, official documentation, and reputable independent reviews and user reports. We never fabricate quotes, ratings, prices, benchmarks, or test results.
+  </p>
+  <h2>Programs we participate in</h2>
+  <p>
+    We may participate in programs including Amazon Associates and brand-direct programs for home office and ergonomic equipment (standing desks, ergonomic chairs, monitor arms, and accessories). Program terms, including cookie length and commission rates, vary by merchant.
+  </p>
+  <h2>Questions</h2>
+  <p>
+    Questions about this disclosure? <a href="/contact">Contact us</a>.
+  </p>
+</BaseLayout>
