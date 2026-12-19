@@ -4,6 +4,8 @@ Per-article review of the five draft articles after the source-verification pass
 
 **Verification pass completed**: SOURCES.md re-verified against primary pages; UVA petite/average/tall seat-height claim removed; CCOHS monitor page removed from seat-depth sources; Uplift F500 URL corrected and model named; speed range updated to 0.8–2 in/s citing Uplift 2 in/s, LifeSpan ~1.5 in/s, Uncaged 0.79 in/s; dual-motor lift capacity range 176–355 lb confirmed; ConSet 501-19 80 kg (~176 lb) confirmed. All five drafts remain ready for owner review.
 
+**Verification round 3 (2026-12-19)**: Cornell 110-130 recline reclassified as research context, not recommendation; UW/BIFMA up to 115° with headrest beyond added; Uncaged figures quoted from manufacturer page (0.79 in/s, 176 lb incl. desktop); height ranges use spec table figures (2-Stage 27.6-46.5, 3-Stage 24.2-49.6); lift capacities note what each includes (Uplift 355 lb incl. desktop; Uncaged 176 lb incl. desktop + equipment; Vari 200 lb and LifeSpan 265 lb unspecified); speed range based only on verified manufacturer figures; standing-desk-vs-converter and chair-material-guide number lists added to SOURCES.md; no article set to draft: false.
+
 ---
 
 ## 1. ergonomic-chair-buying-guide.mdx

@@ -39,9 +39,10 @@ Last updated: 2026-12-19
 - **DePaul University**: "Adjust the back of the chair to a 100°-110° reclined angle." https://offices.depaul.edu/environmental-health-and-safety/ergonomics/Pages/default.aspx
 - **Case Western Reserve University**: "Adjust the back of the chair to a 100°-110° reclined angle." https://case.edu/ehs/safety-subject/ergonomics/office-ergonomics
 - **OSHA eTools, Positions**: "reclined sitting posture recline between 105 and 120 degrees from the thighs." https://www.osha.gov/etools/computer-workstations/positions
-- **Cornell Ergonomics (Hedge)**: lumbar disc pressure and muscle activity lowest at 110-130 degrees supported recline. https://ergo.human.cornell.edu/studentdownloads/DEA3250pdfs/ErgoChair.pdf
+- **Cornell Ergonomics (Hedge)**: research showing lumbar disc pressure and muscle activity lowest at 110-130 degrees supported recline (research context, NOT a recommendation). Cornell's own guidance pages state 100-110 (workstation guide) and 100-130 (city of Ithaca recommendations). https://ergo.human.cornell.edu/studentdownloads/DEA3250pdfs/ErgoChair.pdf
+- **University of Washington facilities guide (BIFMA G1-2013)**: backrest angle 90-110°; headrest needed beyond 115-120°. https://facilities.uw.edu/files/media/uwf-ds-eh-and-s-office-ergonomics-furniture-design.pdf
 - **Western University**: "Recline should be adjustable from 93-113 degree." https://www.uwo.ca/hr/safety/well_being/ergonomics/office/proper_chair.html
-- **Conclusion**: 100-110 degrees is the common upright-recline guidance; OSHA allows 105-120; Cornell research supports up to 130. Article states 100-110 with "some guidelines allow up to 120."
+- **Conclusion**: 100-110 degrees is the common upright-recline guidance; OSHA allows 105-120; UW/BIFMA up to 115 (headrest beyond); Western 93-113. Cornell 110-130 is research context, not a recommendation. Article states 100-110 with "some guidelines allow up to 120."
 
 ### Elbows / armrests
 
@@ -116,10 +117,13 @@ Last updated: 2026-12-19
 ### Lift capacity
 
 - Figure in article: "Single-motor frames are typically rated around 150 to 220 lb; dual-motor frames around 176 to 355 lb (manufacturer examples)."
-- **UPLIFT V2 (F500 T-Frame)**: 355 lb (dual motor). https://www.content.upliftdesk.com/content/pdfs/desks-and-frames/F500-T-Frame-V2-Specs-1.2.pdf (model: F500 T-Frame V2)
-- **Vari Ergo 54x26**: 200 lb (dual motor). https://www.vari.com/on/demandware.static/-/Library-Sites-VariGlobalContentLibrary/default/dw2a781e8a/pdf/spec/Highest/Ergo_54x26_spec-sheet.pdf
-- **LifeSpan (SD900)**: 265 lb (dual motor). https://www.lifespanfitness.com/products/standing-desk
-- **Uncaged Rise Up (2-stage)**: 176 lb (dual motor). https://uncagedergonomics.com/products/rise-up-electric-adjustable-height-standing-desk
+- **UPLIFT V2 (F500 T-Frame)**: 355 lb. https://www.content.upliftdesk.com/content/pdfs/desks-and-frames/F500-T-Frame-V2-Specs-1.2.pdf (model: F500 T-Frame V2)
+- **UPLIFT**: spec sheet says "Lifting capacity 355 lbs" (complete desk product; includes desktop). Source text verified.
+- **Vari Ergo 54x26**: 200 lb. Exact page text: "Weight Capacity: 200 lb" (spec sheet). https://www.vari.com/on/demandware.static/-/Library-Sites-VariGlobalContentLibrary/default/dw2a781e8a/pdf/spec/Highest/Ergo_54x26_spec-sheet.pdf
+- **Vari**: spec sheet does not specify whether capacity includes the desktop. Source text verified.
+- **Vari**: spec sheet does not specify whether capacity includes desktop. Check product page or contact manufacturer.
+- **LifeSpan SD900**: 265 lb. Exact page text: "Weight Limit: 265 lbs" (product page). https://www.lifespanfitness.com/products/standing-desk
+- **LifeSpan**: product page states "Weight Limit: 265 lbs" but does not explicitly say "including desktop." Source text verified.
 - **ConSet 501-19 (single column)**: 80 kg (~176 lb). https://conset.eu/text/downloadFile.aspx?file=../files/documents/brochures/brochure-eu.pdf
 - **Conclusion**: dual-motor frames in sampled specs range 176-355 lb; single-motor frames commonly 150-220 lb per manufacturer listings. Article notes these are examples and to check the spec.
 
@@ -128,8 +132,10 @@ Last updated: 2026-12-19
 - Figure in article: "dual-motor lifts typically move at about 1 to 2 in/s (some models ~1.5 in/s)."
 - **UPLIFT V2 (F500 T-Frame)**: 2 in/s. https://www.content.upliftdesk.com/content/pdfs/desks-and-frames/F500-T-Frame-V2-Specs-1.2.pdf
 - **UPLIFT V2 (alt spec sheet)**: 1.57 in/s (URL now unverified; see note below).
-- **LifeSpan**: 3.8 cm/s (~1.5 in/s). https://www.lifespanfitness.com/products/standing-desk
-- **Uncaged Rise Up**: 0.79 in/s (2-stage). https://uncagedergonomics.com/products/rise-up-electric-adjustable-height-standing-desk
+- **LifeSpan SD900**: 3.8 cm/s (~1.5 in/s). Exact page text: "Operating Speed: 3.8 cm/second" (product page Features and Dimensions). https://www.lifespanfitness.com/products/standing-desk
+- **LifeSpan**: verified speed from manufacturer product page.
+- **Uncaged Rise Up**: 0.79 in/s. Exact page text: "Adjustment speed: 0.79 in/sec" (spec table, shared specifications both models). https://uncagedergonomics.com/products/rise-up-electric-adjustable-height-standing-desk
+- **Uncaged Rise Up**: 176 lb. Exact page text: "Total lifting capacity: 176 lb (desktop + equipment)" (spec table); FAQ: "Both frames are rated for 176 lb of total lifting capacity, including the desktop, monitors, computer equipment and attached accessories." https://uncagedergonomics.com/products/rise-up-electric-adjustable-height-standing-desk
 - **Conclusion**: dual-motor lifts in sampled spec sheets range from about 0.8 to 2 in/s. Speed varies by model; check the spec. (The alt Uplift spec sheet URL could not be verified; the 1.57 in/s figure is noted but not independently confirmed.)
 
 ### Removed / re-sourced
@@ -143,7 +149,7 @@ Last updated: 2026-12-19
 - **UPLIFT V2 (3-stage)**: 24.3-49.9 in. https://www.content.upliftdesk.com/content/pdfs/desks-and-frames/F500-T-Frame-V2-Specs-1.2.pdf
 - **Vari Ergo 54x26**: 25-50.5 in. https://www.vari.com/on/demandware.static/-/Library-Sites-VariGlobalContentLibrary/default/dw2a781e8a/pdf/spec/Highest/Ergo_54x26_spec-sheet.pdf
 - **LifeSpan**: 25.4-51 in. https://www.lifespanfitness.com/products/standing-desk
-- **Uncaged Rise Up**: 2-stage 27.6-46.5 in; 3-stage 24.2-49.6 in. https://uncagedergonomics.com/products/rise-up-electric-adjustable-height-standing-desk
+- **Uncaged Rise Up**: 2-stage frame 27.6-46.5 in; 3-stage frame 24.2-49.6 in. Exact page text: "Frame height | 27.6 - 46.5″ | 24.2 - 49.6″" (spec table). Note: the "Customize your desk" listing on the same page shows 27.2-46.7 in (may include desktop height or be a different config). Use spec table figures. https://uncagedergonomics.com/products/rise-up-electric-adjustable-height-standing-desk
 - **Autonomous Desk 2**: 27.2-46.5 in. https://autonomous.ai/standing-desks
 - **Conclusion**: 3-stage frames ~24-51 in; 2-stage/budget frames ~27-47 in. Article updated from "29 to 47" to "27 to 47" (matches 2-stage specs).
 
@@ -172,6 +178,8 @@ Last updated: 2026-12-19
 
 No specific numeric figures. Qualitative comparison (breathability, durability, maintenance, price band) drawn from manufacturer material specs and published user reports. No numbers to source.
 
+**Numbers in this article:** None. The comparison table uses qualitative labels (High/Medium/Low, Firm/Soft, Mid to high, etc.). No numeric figures.
+
 **Sources verified:**
 - **OSHA eTools, Chairs**: chair features, materials, fit guidance. https://www.osha.gov/etools/computer-workstations/components/chairs
 - **Cornell Ergonomic Workstation Advisor (2018)**: seating posture and chair adjustment guidance; seat pan should leave at least a 1-inch gap behind the knee. https://ergo.human.cornell.edu/ErgoTools/CornellErgonomicWorkstationAdvisor2018.pdf (verified: loads; supports chair fit guidance)
@@ -184,6 +192,16 @@ No specific numeric figures. Qualitative comparison (breathability, durability, 
 ## 5. standing-desk-vs-converter.mdx
 
 No specific numeric figures. Comparison is qualitative (cost band, stability, surface area, setup effort). References the same manufacturer specs and ergonomics guidance as the standing-desk guide.
+
+**Numbers in this article:**
+- 24.3"-49.9" (Uplift F500 height range) — Sources section
+- 2 in/s (Uplift F500 travel speed) — Sources section
+- <48 dB (Uplift F500 noise) — Sources section
+- 355 lb (Uplift F500 lift capacity) — Sources section
+- 25"-50.5" (Vari Ergo 54x26 height range) — Sources section
+- 200 lb (Vari Ergo 54x26 lift capacity) — Sources section
+- 20 to 60 min (CCOHS sit/stand alternating posture) — Sources section
+- 30 min (SafeWork SA posture change interval) — Sources section
 
 **Sources verified:**
 - **UPLIFT Desk F500 T-Frame V2 spec sheet**: https://www.content.upliftdesk.com/content/pdfs/desks-and-frames/F500-T-Frame-V2-Specs-1.2.pdf (broken frma alt URL replaced)
