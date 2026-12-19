@@ -25,7 +25,14 @@ const dest = affiliate.url;
   </head>
   <body>
     <p>Redirecting to <a href={dest} rel="sponsored nofollow noopener">{affiliate.name}</a>…</p>
-    <script define:vars={{ dest }}>
+    <script define:vars={{ dest, slug, trackUrl: import.meta.env.PUBLIC_CLICK_TRACK_URL ?? '' }}>
+      try {
+        if (trackUrl) {
+          const u = trackUrl + (trackUrl.includes('?') ? '&' : '?') + 'slug=' + encodeURIComponent(slug) + '&ts=' + Date.now();
+          if (navigator.sendBeacon) navigator.sendBeacon(u);
+          else fetch(u, { method: 'GET', mode: 'no-cors', keepalive: true });
+        }
+      } catch (e) {}
       window.location.replace(dest);
     </script>
   </body>

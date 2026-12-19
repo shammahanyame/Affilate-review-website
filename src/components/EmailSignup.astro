@@ -1,0 +1,46 @@
+---
+const action = import.meta.env.PUBLIC_EMAIL_SIGNUP_URL ?? '';
+---
+<section class="email-signup" aria-labelledby="signup-heading">
+  <h2 id="signup-heading">Get the free ergonomic setup checklist</h2>
+  <p>Join the list and get a one-page printable checklist for setting up your home office. No spam. Unsubscribe anytime.</p>
+  {action ? (
+    <form action={action} method="post" class="signup-form">
+      <label for="email" class="sr-only">Email address</label>
+      <input id="email" name="email" type="email" required placeholder="you@example.com" />
+      <button type="submit">Send me the checklist</button>
+    </form>
+  ) : (
+    <p class="note"><em>Email signup is not configured yet. Set PUBLIC_EMAIL_SIGNUP_URL to enable.</em></p>
+  )}
+</section>
+
+<style>
+  .email-signup {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    margin: 2rem 0;
+  }
+  .signup-form { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .signup-form input {
+    flex: 1 1 220px;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    font-size: 1rem;
+  }
+  .signup-form button {
+    padding: 0.6rem 1.2rem;
+    background: var(--color-accent);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .signup-form button:hover { background: var(--color-accent-dark); }
+  .note { font-size: 0.9rem; color: var(--color-muted); }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+</style>

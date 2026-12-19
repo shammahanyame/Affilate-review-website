@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EmailSignup from '../components/EmailSignup.astro';
+---
+<BaseLayout title="Free ergonomic desk setup checklist" description="A one-page printable checklist for setting up an ergonomic home office.">
+  <h1>Free ergonomic desk setup checklist</h1>
+  <p>Print this page and check off each item as you set up your workspace.</p>
+
+  <EmailSignup />
+
+  <section class="checklist" aria-label="Ergonomic setup checklist">
+    <h2>Chair</h2>
+    <ul>
+      <li><input type="checkbox" /> Feet flat on the floor (or on a footrest).</li>
+      <li><input type="checkbox" /> Knees near 90 degrees, level with or slightly below hips.</li>
+      <li><input type="checkbox" /> 2 to 4 fingers of space behind the knee.</li>
+      <li><input type="checkbox" /> Lumbar support at the curve of your lower back.</li>
+      <li><input type="checkbox" /> Shoulders relaxed; elbows near 90 degrees on armrests.</li>
+    </ul>
+    <h2>Desk</h2>
+    <ul>
+      <li><input type="checkbox" /> Sitting height: elbows near 90 degrees with hands on keyboard.</li>
+      <li><input type="checkbox" /> Standing height (if applicable): same elbow angle.</li>
+      <li><input type="checkbox" /> Keyboard and mouse close; no reaching.</li>
+      <li><input type="checkbox" /> Wrists straight while typing.</li>
+    </ul>
+    <h2>Monitor</h2>
+    <ul>
+      <li><input type="checkbox" /> Top of screen at or slightly below eye level.</li>
+      <li><input type="checkbox" /> About an arm's length away (20 to 28 inches).</li>
+      <li><input type="checkbox" /> Tilted slightly back (10 to 20 degrees).</li>
+      <li><input type="checkbox" /> No glare from windows or lights.</li>
+    </ul>
+    <h2>Environment</h2>
+    <ul>
+      <li><input type="checkbox" /> Light matches screen brightness.</li>
+      <li><input type="checkbox" /> 20-20-20 rule followed (every 20 min, look 20 ft away for 20 sec).</li>
+      <li><input type="checkbox" /> Stand and move briefly every hour.</li>
+    </ul>
+  </section>
+
+  <p class="print-note"><em>Tip: use your browser's print function to print this page.</em></p>
+</BaseLayout>
+
+<style>
+  .checklist ul { list-style: none; padding: 0; }
+  .checklist li { padding: 0.35rem 0; display: flex; align-items: center; gap: 0.5rem; }
+  .checklist input[type="checkbox"] { width: 1.1rem; height: 1.1rem; }
+  .print-note { font-size: 0.85rem; color: var(--color-muted); margin-top: 1.5rem; }
+  @media print {
+    .site-header, .site-footer, .email-signup { display: none; }
+  }
+</style>
