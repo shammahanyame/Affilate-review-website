@@ -1,8 +1,8 @@
 # ARTICLE REVIEW
 
-Per-article review of the five draft articles after the source-verification pass. Drafts remain `draft: true`; the owner (human gate) decides which to publish.
+Per-article review of the five draft articles after the source-verification pass (2026-12-19). Drafts remain `draft: true`; the owner (human gate) decides which to publish.
 
-Last updated: 2026-12-19
+**Verification pass completed**: SOURCES.md re-verified against primary pages; UVA petite/average/tall seat-height claim removed; CCOHS monitor page removed from seat-depth sources; Uplift F500 URL corrected and model named; speed range updated to 0.8–2 in/s citing Uplift 2 in/s, LifeSpan ~1.5 in/s, Uncaged 0.79 in/s; dual-motor lift capacity range 176–355 lb confirmed; ConSet 501-19 80 kg (~176 lb) confirmed. All five drafts remain ready for owner review.
 
 ---
 
